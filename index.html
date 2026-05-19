@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saúde na Jornada Urbana | Dicas Rápidas</title>
+    <style>
+        :root {
+            --primary: #1a365d;
+            --accent: #e6a100;
+            --bg: #f7fafc;
+            --card-bg: #ffffff;
+            --text: #2d3748;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            padding-bottom: 40px;
+        }
+
+        header {
+            background-color: var(--primary);
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            border-bottom: 5px solid var(--accent);
+        }
+
+        header h1 {
+            font-size: 1.8rem;
+            margin-bottom: 8px;
+        }
+
+        header p {
+            font-size: 1rem;
+            opacity: 0.9;
+            font-style: italic;
+        }
+
+        .container {
+            max-width: 500px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .intro {
+            background: #fffdf5;
+            border-left: 4px solid var(--accent);
+            padding: 15px;
+            margin-bottom: 25px;
+            border-radius: 4px;
+            font-size: 0.95rem;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+
+        h2 {
+            color: var(--primary);
+            margin: 20px 0 10px 0;
+            font-size: 1.3rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 15px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+            border: 1px solid #e2e8f0;
+        }
+
+        .card-meta {
+            font-size: 0.85rem;
+            color: #718096;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+
+        .links-section .btn {
+            display: block;
+            background-color: var(--primary);
+            color: white;
+            text-align: center;
+            padding: 12px;
+            margin-bottom: 10px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background 0.2s;
+        }
+
+        .links-section .btn:hover {
+            background-color: #2b6cb0;
+        }
+
+        .links-section .btn-secondary {
+            background-color: #edf2f7;
+            color: var(--primary);
+            border: 1px solid #cbd5e0;
+        }
+
+        .links-section .btn-secondary:hover {
+            background-color: #e2e8f0;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            font-size: 0.8rem;
+            color: #a0aec0;
+            padding: 0 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Saúde na Jornada Urbana</h1>
+        <p>Seu bem-estar não pode esperar o ônibus passar</p>
+    </header>
+
+    <div class="container">
+        <div class="intro">
+            <strong>Olá, passageiro!</strong> Este espaço foi pensado para você economizar tempo e internet. Abaixo estão orientações rápidas e validadas sobre cuidados com a saúde para aplicar no seu dia a dia.
+        </div>
+
+        <h2>📌 Cuidados Preventivos Urgentes</h2>
+
+        <div class="card">
+            <h3>❤️ Pressão Alta (Hipertensão)</h3>
+            <p>Conhecida como o inimigo silencioso. Evite o excesso de sal e alimentos ultraprocessados (como macarrão instantâneo, embutidos e salgadinhos). O estresse do trânsito ajuda a elevar a pressão; tente respirar fundo.</p>
+            <div class="card-meta">Ação: Reduzir sal salva vidas.</div>
+        </div>
+
+        <div class="card">
+            <h3>💧 Hidratação Diária</h3>
+            <p>Carregar uma garrafinha de água limpa evita infecções urinárias, regula a temperatura do corpo nos dias quentes de ônibus lotado e melhora o rendimento do seu cérebro no trabalho.</p>
+            <div class="card-meta">Ação: Beba água mesmo sem sede.</div>
+        </div>
+
+        <div class="card">
+            <h3>🦟 Combate à Dengue</h3>
+            <p>O mosquito se prolifera perto de nós. Tire 10 minutos no final de semana para revisar o quintal, virar garrafas e eliminar focos de água parada. Proteja sua família.</p>
+            <div class="card-meta">Ação: Água parada é perigo real.</div>
+        </div>
+
+        <h2>🔗 Links Úteis e Atendimento</h2>
+        <div class="links-section">
+            <a href="https://www.gov.br/saude/pt-br" target="_blank" class="btn">Portal do Ministério da Saúde</a>
+            <a href="https://www.sjp.pr.gov.br/" target="_blank" class="btn btn-secondary">Prefeitura de São José dos Pinhais</a>
+            <a href="https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z" target="_blank" class="btn btn-secondary">Guia de Saúde de A a Z (SUS)</a>
+        </div>
+
+        <footer>
+            <p>Projeto de Extensão Universitária em consonância com a ODS 3 da ONU.</p>
+            <p>Desenvolvido com foco em acessibilidade e economia de dados.</p>
+        </footer>
+    </div>
+
+</body>
+</html>
